@@ -1513,9 +1513,20 @@ drawing surface. A narrow increment or pure-style test does not certify
 all drawings, rendering or live play.
 
 Fonts must cover the selected resource set and every native dropdown name,
-including CJK names when English is selected. Keep the same required-text set,
-English fallbacks, native symbols and locale number separators in strict glyph
-checks; never filter a missing glyph to make a check pass.
+including CJK names when English is selected. Strict coverage applies to
+rendered localized text, English fallbacks, meaningful symbols, and locale
+number separators. Keep unused sample characters and optional decoration out
+of this gate. When a decorative status mark is rendered, use a verified glyph
+or draw the equivalent mark without changing the underlying value.
+
+A requested glyph range does not prove atlas coverage. ChokeAbo included
+unused U+26AB in required text, and one missing glyph blocked every window.
+All three bundled Selawik faces lack U+26AB. Verify the live managed atlas by
+role with FindGlyphNoFallback and check shaped text through the shaping
+renderer. Validate once per atlas generation, log the missing roles and
+codepoints with the locale, and offer recovery using the host font when
+essential text or font creation fails. Verify language and scale rebuilds,
+retry or English recovery, and the packaged plugin in Dalamud.
 
 Use the shared `AethertekUI.Dalamud.MaterialFontAtlas.CreateFont(atlas, weight,
 sizePx, glyphRanges, language, assetRoot)` managed-atlas route for portable UI text.
