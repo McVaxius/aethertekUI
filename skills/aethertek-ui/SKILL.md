@@ -1065,6 +1065,8 @@ user-controlled replacement path; local checks do not establish game acceptance.
 
 Treat the plugin UI language and the game's native language as separate inputs. For native menu and prompt checks, use the current game's localized sheets where available. For CN data held outside those sheets, use the [CN datamine tag](https://github.com/thewakingsands/ffxiv-datamining-cn/tags) that matches the game build. Keep localized checks in the plugin that owns the interaction and prefer stable row IDs where the game exposes them.
 
+CN Dalamud can return Simplified Chinese for an explicit English sheet request when its English language pack is absent. Use stable row IDs or handle both source labels when such a lookup is required. [CN Dalamud DataManager](https://github.com/ottercorp/Dalamud/blob/ecc6aa2be406861e2c3925d598c80426132738ac/Dalamud/Data/DataManager.cs)
+
 Confirm addon value types and offsets, ownership, callback arguments, and timing on the actual CN client. Version-matched sheets verify text and row IDs. Exercise both the global and CN paths, including incorrect or late prompts, before reporting runtime compatibility. Use Deep Ducking's Palace of the Dead save and entry flow as the first end-to-end case.
 
 For protected modules, verify that the package loads against the installed public host and its actual Dalamud distribution. Check an unreported release track separately from a dependency version mismatch. Keep any version normalization specific to the evidenced host and assembly pair. Preserve package authentication, host identity and load-context checks, and exact Access and UI contracts.
