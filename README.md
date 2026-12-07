@@ -247,6 +247,8 @@ CN Dalamud can return Simplified Chinese for an explicit English sheet request w
 
 Confirm addon value types and offsets, ownership, callback arguments, and timing on the actual CN client. Version-matched sheets verify text and row IDs. Exercise both the global and CN paths, including incorrect or late prompts, before reporting runtime compatibility. Use Deep Ducking's Palace of the Dead save and entry flow as the first end-to-end case.
 
+When a public shell and Access build reference link the same loader, keep CN host detection in that shared code. Check the signed Access ZIP with the published shell against official CN and global Dalamud. Use an offline fixture for a reported assembly identity that the current CN bundle no longer ships.
+
 For protected modules, verify that the package loads against the installed public host and its actual Dalamud distribution. Check an unreported release track separately from a dependency version mismatch. Keep any version normalization specific to the evidenced host and assembly pair. Preserve package authentication, host identity and load-context checks, and exact Access and UI contracts.
 
 ### Windows-shaped Hindi text
