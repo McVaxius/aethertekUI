@@ -1073,6 +1073,24 @@ When a public shell and Access build reference link the same loader, keep CN hos
 
 For protected modules, verify that the package loads against the installed public host and its actual Dalamud distribution. Check an unreported release track separately from a dependency version mismatch. Keep any version normalization specific to the evidenced host and assembly pair. Preserve package authentication, host identity and load-context checks, and exact Access and UI contracts.
 
+### Community text patches
+
+Community text patches can replace the global client's Excel data while the
+client still reports Japanese. With the `TW 7.58.1201` patch, Lumina read
+`從頭開始` from `Addon` row `10404` in the Japanese language slot. The English
+slot still returned `Entrance`. Resolve native text by row ID from the active
+client's game data and compare it with the decoded addon value.
+[Reference patch](https://drive.google.com/drive/folders/1XrBMxvCBLa8aydoy4EdGS1G6ZLNjKH5Q)
+
+For Palace of the Dead, `custom/008/CtsDdd1Entrance_00821` rows `2` and `3` supply
+the entrance and reset choices. Rows `18` and `20` supply the next-floor choice
+and its confirmation. `Addon` rows `10404`, `10405`, `10463`, and `10464` label the
+entrance, floor, load list, and reset list. `Warp` row `131236` supplies the
+intermission exit question. `GimmickYesNo` rows `103` and `105` supply the
+save-and-leave confirmations and their buttons. Keep the plugin's NPC or
+object, addon layout, save-slot, and confirmation ownership checks. Verify the
+native values and callbacks with a live capture from the patched client.
+
 ## GitHub Actions provisioning
 
 For every consumer adoption, determine how its CI and release builds will obtain
