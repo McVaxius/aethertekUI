@@ -1091,6 +1091,12 @@ save-and-leave confirmations and their buttons. Keep the plugin's NPC or
 object, addon layout, save-slot, and confirmation ownership checks. Verify the
 native values and callbacks with a live capture from the patched client.
 
+The reporter verified Deep Ducking Access 2.1.0.2 on December 14, 2026 with the
+Traditional Chinese patch. DDuck read the saved floor, job, and level, selected
+the localized reset option for a failed save, and entered floor 51 through the
+localized Palace entrance. The reporter is still checking floor transitions
+and the save-and-leave confirmation.
+
 ## GitHub Actions provisioning
 
 For every consumer adoption, determine how its CI and release builds will obtain
