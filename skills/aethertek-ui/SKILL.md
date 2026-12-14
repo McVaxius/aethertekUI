@@ -1097,6 +1097,8 @@ the localized reset option for a failed save, and entered floor 51 through the
 localized Palace entrance. The reporter is still checking floor transitions
 and the save-and-leave confirmation.
 
+The active-client row lookup is approved for use in other plugins.
+
 ## GitHub Actions provisioning
 
 For every consumer adoption, determine how its CI and release builds will obtain
