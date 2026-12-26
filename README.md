@@ -397,8 +397,12 @@ only while XA Slave is loaded. The button issues `/xa mods` to open the provider
 existing Utility > XA Mods panel; it does not invoke the log cleaner. The original
 four-argument exporter API, button identity, label and behavior are retained.
 
-Implement approved plugin mockups faithfully. When a design exposes a component
-or layout gap, improve AethertekUI and demonstrate the addition in the showcase.
+Use editable SVG for new plugin UI mockups and design references. Review the SVG
+in VectorCraft when available and use its geometry and labels during implementation.
+See the [AethertekUI skill](skills/aethertek-ui/SKILL.md#evolve-through-approved-designs)
+for the mockup and comparison workflow, including VectorCraft and PhotoCraft through
+ArtCraft MCP. When a design exposes a component or layout gap, improve AethertekUI
+and demonstrate the addition in the showcase.
 Update the skill when real integrations establish better practices. AutoParty
 remains skipped; this delivery establishes the foundation without plugin edits,
 client installation, live-game tests, release packaging or publication.

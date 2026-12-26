@@ -12,8 +12,10 @@ text before delivery; report identity matches without repeating the name.
 Read [skills/aethertek-ui/SKILL.md](skills/aethertek-ui/SKILL.md) when developing
 the library or adopting it in a compatible C# ImGui consumer. Preserve existing
 Material component names, public signatures, behavior and internal ImGui IDs.
-Implement approved mockups faithfully. Improve a missing library component or
-layout capability and demonstrate it in the showcase when adoption requires it.
+Author new UI mockups and design references as editable SVG. Use VectorCraft
+for review when available and implement the approved SVG faithfully. Improve a
+missing library component or layout capability and demonstrate it in the showcase
+when adoption requires it.
 Update the usage skill when real integrations establish better practices.
 
 Dot-source `eng/Enter-RepoEnv.ps1` before invoking toolchains. Keep tool caches,
