@@ -1214,13 +1214,15 @@ Keeping controls and labels in SVG makes the reference measurable and avoids
 redrawing the UI after each review.
 
 Use the tool's native MCP server, either local or on an authorized media host.
-Submit a named input, the intended edit, elements to preserve, and the desired
-output. Keep original assets intact and export a separate review file. On a
-media host, send input files through the configured transfer path and read back
-the exported result. Wait for a raster operation to finish before interpreting
-the preview or exporting. Verify the resulting geometry, labels, layers and
-pixels as appropriate. Media tool success verifies the asset. Native ImGui
-render and interaction checks verify the implementation.
+Route clearly specified operations to a tool that supports the media format.
+Crops, conversions, layer changes and adjustments to marked regions are good
+fits. Resolve ambiguous subjects or masks during design review before sending
+the edit. Supply the input, target region or layer, elements to preserve and
+desired output. Keep originals intact and export a separate review file. On a
+media host, use the configured file transfer and read back the result. Wait
+for raster operations to finish before inspecting the preview or exporting.
+Verify the asset's geometry, labels, layers or pixels. Use native ImGui render
+and interaction checks for implementation verification.
 
 See [VectorCraft](https://getartcraft.com/apps/vectorcraft) and
 [PhotoCraft](https://getartcraft.com/apps/photocraft).
