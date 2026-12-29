@@ -414,7 +414,12 @@ preserved in commit `1f65827` before rebranding. Original showcase attribution t
 **CombatReborn** remains in project/manifest metadata. The implementation is
 independent of GBR, ElliLib, RSR and game-specific plugin code. OKLab/OKLCH uses
 [Bjorn Ottosson's published matrices](https://bottosson.github.io/posts/oklab/).
-No root license was supplied; this conversion adds no licensing terms.
+
+Original AethertekUI contributions by mcvaxius are licensed under the GNU
+Affero General Public License, version 3 only. [License text](LICENSE)
+
+The imported CombatReborn snapshot came without a root license. Bundled
+third-party material follows its accompanying notices.
 
 `PROJECT_MISSION.md`, GBR documents and prior verification reports remain intact
 as historical context from another machine. Their paths, authorizations and test
